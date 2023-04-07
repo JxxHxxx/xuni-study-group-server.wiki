@@ -22,7 +22,7 @@
 * **종료** 상태 스터디는 스터디 목록에 보이지 않습니다. 다만 종료된 스터디까지 보는 옵션을 활성화할 경우 종료된 스터디도 볼 수 있습니다.
 
 
-# Subject Domain
+# Product Domain
 
 
 # Member Domain
