@@ -1,3 +1,2 @@
 ## Group Entity
-
-![image](https://user-images.githubusercontent.com/87173870/232416580-aa7ee163-6234-4300-a2dc-1a2b7a6a6956.png)
+![image](https://user-images.githubusercontent.com/87173870/232981610-69ef0156-4318-4ec0-9d5b-eff6768041ce.png)
