@@ -4,6 +4,7 @@
 * API는 Rest Docs로 명세한다.
 
 # 2차 스코프
+* 복잡한 Query 기능 API를 JPQL에서 Querydsl로 리펙토링한다. 
 * Jenkins로 CI/CD 환경을 구축한다.
 * 톰캣 WAS에서 작동하는 스케줄링을 aws lambda에서 작동하도록 변경한다.
 * Auto Scaling 환경을 구축한다. (비용이 발생할 수 있으니 테스트만 해본다.)
