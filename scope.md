@@ -8,4 +8,5 @@
 * 스케줄링 aws lambda로 변경
 * Auto Scaling 구축
 * 모니터링 환경 구축
+* Oauth2 방식 로그인 구축
 
