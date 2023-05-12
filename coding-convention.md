@@ -1,19 +1,22 @@
 ### 계층 별 역할과 책임
 1. 계층은 Domain - Application - Presentation 로 구성된다.
-2. CQRS를 도입할 경우 Command를 위한 객체는 Domain / Query 를 위한 객체는 Query 패키지를 만들어 위치시킨다.
+2. CQRS를 도입할 경우 Command를 위한 객체는 Domain / Query를 위한 객체는 Query 패키지를 만들어 위치시킨다.
 
 ### Domain layer
+```
 1. 도메인 레이어에는 크게 애그리거트와 Repository 가 존재한다.
 2. 애그리거트는 엔티티(Entity)와 값 타입(Embedded)으로 이루어져있다.  
-
-#### 애그리거트의 프로퍼티 변경 권한
+```
+**애그리거트의 프로퍼티 변경 권한**
+```
 1. 애그리거트는 프로퍼티를 변경(Command)할 책임을 가진다. 오직 애그리거트만 가지고 있다.  
 2. 변경 기능이 있는 메서드의 호출을 **Application** 계층에서 이뤄진다.
-
+```
 ### Application layer
+```
 1. **Domain layer**와 직접적으로 협력하는 계층이다.
 2. 반환 값을 dto로 만들어 **Presentation**에 넘기는 책임을 가지고 있다.
-
+```
 ### Presentation layer
 1. **Application layer**와 직접적으로 협력하는 계층이다.
 2. 클라이언트의 요청을 받고 이에 따라 응답할 책임을 가진다.
@@ -42,6 +45,27 @@ protected boolean hasNotLeftCapacity() {
 ```
 private void checkHost(Long memberId) {
     if (host.isNotHost(memberId)) throw new NotPermissionException(NOT_PERMISSION);
+```
+
+##
+
+### 개발 방법
+1. 기본적으로 DDD로 진행한다. DDD를 적용하는 가장 중요한 이유는 도메인 간 결합성을 낮추기 위함이다. 이를 위해 두 가지 규칙을 따른다.
+
+```
+(1) 타 도메인 간 직접 참조를 지양한다. 식별자를 통해 간접 참조한다.
+ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않는다.
+
+(2) 타 도메인간 강한 결합은 이벤트를 통해 느슨하게 만든다.
+``` 
+
+2. 요구 사항 분석(스펙 정의) - 구현 <-> 단위 테스트 - API 명세 순으로 개발한다.
+```
+(1) 요구 사항은 wiki에 명시한다.
+
+(2) 구현은 domain - application - presentation 순으로 개발하고 각 레이어의 개발을 마친 뒤에는 단위 테스트를 진행한다.
+
+(3) presentation 계층의 개발 및 테스트가 완료되면 Rest Docs 로 API를 명세한다.
 ```
 
 ##
