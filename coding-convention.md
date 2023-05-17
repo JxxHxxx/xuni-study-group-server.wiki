@@ -16,7 +16,8 @@ ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않�
 ```
 1. feat, fix 브랜치 : 기능 개발, 수정 작업을 한다. 작업이 완료된 브랜치는 Dev에 merge한다.
 2. dev 브랜치 : 일주일 단위로 Main 브랜치에 merge 한다.
-3. main 브랜치 : main 브랜치에 merge 되면 jenkins 트리거가 프로젝트 배포 작업을 시작한다. (현재 트리거 미구현/jenkins 서버에서 작업 버튼을 눌러 시작)
+3. main 브랜치 : main 브랜치에 merge 되면 jenkins 트리거가 프로젝트 배포 작업을 시작한다. 
+(현재 트리거 미구현/jenkins 서버에서 작업 버튼을 눌러 시작)
 ```
 
 2. step.1 요구 사항 분석(스펙 정의) - step 2.구현 <-> 단위 테스트 및 SQL 실행 계획 확인 - step3. API 명세 순으로 개발한다.
