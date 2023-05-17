@@ -56,18 +56,17 @@ ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않�
 
 ### 메서드 명 규칙
 1. `getXXX()` : 순수하게 프로퍼티를 조회한다. lombok 라이브러리의 `@Getter`를 사용한다.
-2. `setXXX()` 금지 : 프로퍼티 변경 메서드는 가급적이면 더 의미있게 네이밍한다.
-3. `isXxx()`, `isNotXxx()` : 특정 조건에서의 프로퍼티의 상태에 대한 참/거짓만을 판별한다. <br> 
+2. `isXxx()`, `isNotXxx()` : 특정 조건에서의 프로퍼티의 상태에 대한 참/거짓만을 판별한다. <br> 
 ```
 protected boolean isHost(Long memberId) {
     return this.hostId.equals(memberId);
 ```
-4. `hasXxx()`, `hasNotXxx()` : 2번을 대체할 수 있다.
+3. `hasXxx()`, `hasNotXxx()` : 2번을 대체할 수 있다.
 ```
 protected boolean hasNotLeftCapacity() {
     return this.leftCapacity <= 0;
 ```
-5. `checkXxx()` : boolean 타입을 반환하는 메서드를 호출할 수 있고 이에 따라 예외 처리가 가능하다.
+4. `checkXxx()` : boolean 타입을 반환하는 메서드를 호출할 수 있고 이에 따라 예외 처리가 가능하다.
 ```
 private void checkHost(Long memberId) {
     if (host.isNotHost(memberId)) throw new NotPermissionException(NOT_PERMISSION);
