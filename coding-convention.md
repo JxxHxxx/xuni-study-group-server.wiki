@@ -1,3 +1,27 @@
+### 개발 방법
+1. 기본적으로 DDD로 진행한다. DDD를 적용하는 가장 중요한 이유는 도메인 간 결합성을 낮추기 위함이다. 이를 위해 두 가지 규칙을 따른다.
+
+```
+(1) 타 도메인 간 직접 참조를 지양한다. 식별자를 통해 간접 참조한다.
+ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않는다.
+
+(2) 타 도메인간 강한 결합은 이벤트를 통해 느슨하게 만든다.
+``` 
+
+2. 요구 사항 분석(스펙 정의) - 구현 <-> 단위 테스트 및 SQL 실행 계획 확인 - API 명세 순으로 개발한다.
+```
+(1) 요구 사항은 wiki에 명시한다.
+
+(2) 구현은 domain - application - presentation 순으로 개발한다.
+- 각 레이어의 개발을 마친 뒤에는 단위 테스트를 진행한다.
+- presentation 계층 개발을 마치면 SQL 실행 계획을 확인하여 의도한대로 Query가 호출되는지 확인한다.
+- 예상 밖에 성능이 발생하면 요구 사랑 분석으로 다시 돌아간다.
+
+(3) presentation 계층의 개발 및 테스트 및 SQL 실행 계획 확인을 완료되면 Rest Docs 로 API를 명세한다.
+```
+
+##
+
 ### 계층 별 역할과 책임
 1. 계층은 Domain - Application - Presentation 로 구성된다.
 2. CQRS를 도입할 경우 Command를 위한 객체는 Domain / Query를 위한 객체는 Query 패키지를 만들어 위치시킨다.
@@ -45,27 +69,6 @@ protected boolean hasNotLeftCapacity() {
 ```
 private void checkHost(Long memberId) {
     if (host.isNotHost(memberId)) throw new NotPermissionException(NOT_PERMISSION);
-```
-
-##
-
-### 개발 방법
-1. 기본적으로 DDD로 진행한다. DDD를 적용하는 가장 중요한 이유는 도메인 간 결합성을 낮추기 위함이다. 이를 위해 두 가지 규칙을 따른다.
-
-```
-(1) 타 도메인 간 직접 참조를 지양한다. 식별자를 통해 간접 참조한다.
-ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않는다.
-
-(2) 타 도메인간 강한 결합은 이벤트를 통해 느슨하게 만든다.
-``` 
-
-2. 요구 사항 분석(스펙 정의) - 구현 <-> 단위 테스트 - API 명세 순으로 개발한다.
-```
-(1) 요구 사항은 wiki에 명시한다.
-
-(2) 구현은 domain - application - presentation 순으로 개발하고 각 레이어의 개발을 마친 뒤에는 단위 테스트를 진행한다.
-
-(3) presentation 계층의 개발 및 테스트가 완료되면 Rest Docs 로 API를 명세한다.
 ```
 
 ##
