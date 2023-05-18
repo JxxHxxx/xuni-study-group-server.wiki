@@ -163,8 +163,8 @@ ex) JAVA 카테고리를 선택하면 JAVA 카테고리 그룹만 조회됩니�
 
 **조건**
 ```
-1. 그룹 상태 시작 전(GATHERING, GATHER_COMPLETE) , 시작(START) , 종료(END), 모두(GATHERING, GATHER_COMPLETE, START, END) 
-조건에 따라 조회 가능해야 한다.
+1. 그룹 상태 시작 전(GATHERING, GATHER_COMPLETE) , 시작(START) , 종료(END), 
+모두(GATHERING, GATHER_COMPLETE, START, END) 조건에 따라 조회 가능해야 한다.
 ```
 
 **추가로 고려해야 할 부분** <br>
