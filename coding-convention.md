@@ -34,7 +34,7 @@ ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않�
 
 ##
 
-### 계층 별 역할과 책임
+### 계층 별 역할과 책임 ([상세 내용 링크](https://github.com/JxxHxxx/xuni-api-server/issues/59))
 1. 계층은 Domain - Application - Presentation 로 구성된다.
 2. CQRS를 도입할 경우 Command를 위한 객체는 Domain / Query를 위한 객체는 Query 패키지를 만들어 위치시킨다.
 
