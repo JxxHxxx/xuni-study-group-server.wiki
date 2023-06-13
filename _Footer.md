@@ -1,9 +1,12 @@
 ### Project Roles
 - [coding convention](https://github.com/JxxHxxx/xuni-api-server/wiki/coding-convention)
 
+### ERD
+- [ERD history](https://github.com/JxxHxxx/xuni-api-server/wiki/Entity-Relationship-Diagram)
+
 ### Domain Roles
 - [Group](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-roles#group-domain)
 - [Auth](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-roles#auth-domain)
-- [Study-Product]()
+- [Study-Product](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-:-study-products)
 - [Review]()
 - [Statistics]() 
