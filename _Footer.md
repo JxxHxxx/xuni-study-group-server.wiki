@@ -8,5 +8,5 @@
 - [Group](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-roles#group-domain)
 - [Auth](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-roles#auth-domain)
 - [Study-Product](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-:-study-products)
-- [Review]()
-- [Statistics]() 
+- [Review(업데이트 중)]()
+- [Statistics(업데이트 중)]() 
