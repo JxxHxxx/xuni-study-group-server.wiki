@@ -10,3 +10,6 @@
 - [Study-Product](https://github.com/JxxHxxx/xuni-api-server/wiki/domain-:-study-products)
 - [Review(업데이트 중)]()
 - [Statistics(업데이트 중)]() 
+
+### Plan
+- [Scope](https://github.com/JxxHxxx/xuni-api-server/wiki/scope)
