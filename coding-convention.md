@@ -65,7 +65,7 @@ ex) @ManyToOne 을 통해 타 도메인과 직접적으로 연관을 맺지 않�
 
 ##
 
-### 메서드 명 규칙
+### 메서드 명 규칙 - 일반
 1. `getXXX()` : 순수하게 프로퍼티를 조회한다. lombok 라이브러리의 `@Getter`를 사용한다.
 2. `isXxx()`, `isNotXxx()` : 특정 조건에서의 프로퍼티의 상태에 대한 참/거짓만을 판별한다. <br> 
 ```
@@ -90,6 +90,8 @@ protected boolean hasEqualId(Long groupMemberId) {
     return this.groupMemberId.equals(groupMemberId);
 }
 ```
+
+### 메서드 명 규칙 - Querydsl 조건식
 
 ##
 
