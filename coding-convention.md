@@ -91,7 +91,7 @@ protected boolean hasEqualId(Long groupMemberId) {
 }
 ```
 
-### 메서드 명 규칙 - Querydsl 조건식
+### method_rules_querydsl_condition
 
 ##
 
