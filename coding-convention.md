@@ -83,6 +83,14 @@ private void checkHost(Long memberId) {
     if (host.isNotHost(memberId)) throw new NotPermissionException(NOT_PERMISSION);
 ```
 
+*2023/07/13 add*   
+5. 객체의 필드 값이 같은지(동등) 판단할 때는 `Equal` 사용 객체가 동일한지 판단할 때는 `Same` 을 사용한다.
+```
+protected boolean hasEqualId(Long groupMemberId) {
+    return this.groupMemberId.equals(groupMemberId);
+}
+```
+
 ##
 
 ### 테스트 코드 규칙
