@@ -90,6 +90,7 @@ protected boolean hasEqualId(Long groupMemberId) {
     return this.groupMemberId.equals(groupMemberId);
 }
 ```
+##
 
 ### method_rules_querydsl_condition 
 
@@ -111,6 +112,33 @@ xuni에서는 일반적으로 복잡한 동적 쿼리를 작성해야 할 때 Qu
 * `=` 조건
 ```
 xxxEqual(param)
+```
+* `like` 조건
+```
+xxxLike(param)
+```
+* `in` 조건
+```
+xxxIn(param)
+```
+
+예시)
+```
+// 아래와 같은 쿼리가 나간다고 할 때
+select *
+from study_group sg
+where sg.category = 'JPA'
+  and sg.group_status in ('GATHERING', 'GATHER_COMPLETE', 'START')
+  and sg.subject like '%자바%' escape '!'
+```
+   
+```
+//이와 같이 작성하여 쿼리를 예측할 수 있도록 한다.
+.where(
+       categoryEqual(condition.getCategory()),
+       groupStatusIn(condition.getGroupStatus()),
+       studySubjectLike(condition.getSubject())
+      )
 ```
 
 ##
