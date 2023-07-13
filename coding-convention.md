@@ -83,15 +83,35 @@ private void checkHost(Long memberId) {
     if (host.isNotHost(memberId)) throw new NotPermissionException(NOT_PERMISSION);
 ```
 
-*2023/07/13 add*   
-5. 객체의 필드 값이 같은지(동등) 판단할 때는 `Equal` 사용 객체가 동일한지 판단할 때는 `Same` 을 사용한다.
+
+5. 객체의 필드 값이 같은지(동등) 판단할 때는 `Equal` 사용 객체가 동일한지 판단할 때는 `Same`을 사용한다
 ```
 protected boolean hasEqualId(Long groupMemberId) {
     return this.groupMemberId.equals(groupMemberId);
 }
 ```
 
-### method_rules_querydsl_condition
+### method_rules_querydsl_condition 
+
+xuni에서는 일반적으로 복잡한 동적 쿼리를 작성해야 할 때 Queydsl을 사용합니다.   
+하지만 Querydsl을 사용할 땐 편하지만 코드를 읽을 때, 어떤 쿼리가 나가게 될지 예측하기 어렵습니다.   
+이러한 단점을 보완하기 위해 몇 가지 규칙을 지정하겠습니다.
+
+
+1. 아래 링크를 Queydsl 구현체에 주석으로 추가해주세요.  
+```
+<a href="https://github.com/JxxHxxx/xuni-api-server/wiki/coding-convention#method_rules_querydsl_condition" />
+```
+예시)   
+   
+![image](https://github.com/JxxHxxx/xuni-api-server/assets/87173870/c8d650ae-2323-4679-9b96-bbe1c832b1cd)
+
+2. WHERE 조건문 메서드 명 규칙
+
+* `=` 조건
+```
+xxxEqual(param)
+```
 
 ##
 
