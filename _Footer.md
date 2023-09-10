@@ -1,5 +1,5 @@
 ## xuni - verson 2.0
- 
+- [multi mudule](https://github.com/JxxHxxx/xuni-study-group-server/wiki/modules)
 
 ## xuni - version 1.0
 
